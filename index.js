@@ -5,7 +5,7 @@ import sub from './sub.js';
 
 /* =========== Client ========== */
 const client = new Client({
-  phoneNumber:'963989296824', // Bot number
+  phoneNumber:'2‏‪01229982764‬‏', // Bot number
   prefix: [".", "/", "!"],
   fromMe: false, 
   owners: [
