@@ -1,29 +1,23 @@
+
 {
-  "name": "Pomni AI",
-  "version": "2.0.0",
-  "description": "Simple WhatsApp bot, Modified by VENi - youssefv",
+  "name": "alhwary-ai",
+  "version": "2.0.1",
+  "description": "ALHWARY WhatsApp Bot",
   "main": "index.js",
   "type": "module",
   "scripts": {
     "start": "node index.js"
   },
-  "keywords": ["whatsapp-bot", "pomni-ai"],
-  "author": "VENi - youssefv",
-  "license": "MIT",
-  "dependencies": {
-    "meowsab": "https://github.com/deveni0/ws/tarball/main",
-    "sharp": "https://github.com/deveni0/sharp-tmx/tarball/main",
-    "cheerio": "1.0.0-rc.12",
-    "chokidar": "^5.0.0",
-    "file-type": "^18.0.0",
-    "form-data": "^4.0.5",
-    "qs": "*",
-    "wa-sticker-formatter": "^4.3.2"
+  "engines": {
+    "node": ">=22 <27"
   },
-  "overrides": {
-    "sharp": "https://github.com/deveni0/sharp-tmx/tarball/main",
-    "*": {
-      "sharp": "https://github.com/deveni0/sharp-tmx/tarball/main"
-    }
+  "dependencies": {
+    "cheerio": "1.0.0",
+    "chokidar": "4.0.3",
+    "file-type": "18.7.0",
+    "form-data": "4.0.4",
+    "qs": "6.14.0",
+    "sharp": "0.34.5",
+    "wa-sticker-formatter": "4.3.2"
   }
 }
